@@ -10,7 +10,7 @@ Whether you're learning Apigee, exploring enterprise API management, or reviewin
 
 Hands-on Apigee X labs for API security, traffic control, API composition, shared governance, and CI/CD, with a one-click free Cloud Shell run.
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/SunnyJayaRaju/Apigee-Lab"><img alt="Status: Actively Maintained" src="https://img.shields.io/badge/Status-Actively_Maintained-success?style=flat-square" /></a>
   <a href="https://github.com/SunnyJayaRaju/Apigee-Lab/actions/workflows/apigee-ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/SunnyJayaRaju/Apigee-Lab/apigee-ci.yml?branch=main&label=CI&style=flat-square" /></a>
   <a href="https://github.com/SunnyJayaRaju/Apigee-Lab/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/SunnyJayaRaju/Apigee-Lab?style=flat-square" /></a>
@@ -19,7 +19,7 @@ Hands-on Apigee X labs for API security, traffic control, API composition, share
 
 ## 🚀 Try the Lab (Zero Setup · Free)
 
-<p align="center">
+<p align="left">
   <a href="https://ssh.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/SunnyJayaRaju/Apigee-Lab.git">
     <img alt="Open the lab in Google Cloud Shell" src="https://img.shields.io/badge/▶%20Try%20the%20Lab-Google%20Cloud%20Shell-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
   </a>
